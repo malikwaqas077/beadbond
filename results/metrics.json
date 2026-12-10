@@ -1,0 +1,38 @@
+{
+  "n_layers": 960,
+  "n_jobs": 24,
+  "n_test_layers": 320,
+  "fail_rate": 0.7020833333333333,
+  "test_fail_rate": 0.68125,
+  "width_rmse_mm": 0.41,
+  "width_rmse_rule_mm": 0.652,
+  "temp_rmse_c": 2.35,
+  "temp_rmse_rule_c": 31.29,
+  "fail_f1": 1.0,
+  "fail_f1_rule": 0.836,
+  "tau_s": 260.0,
+  "target_width_mm": 12.0,
+  "bond_window_c": [
+    142.0,
+    188.0
+  ],
+  "synthetic": true,
+  "fast": false,
+  "replay": {
+    "cold_long": {
+      "job_index": 21,
+      "open_fail_rate": 1.0,
+      "closed_fail_rate": 0.025
+    },
+    "fast_starved": {
+      "job_index": 19,
+      "open_fail_rate": 1.0,
+      "closed_fail_rate": 0.075
+    },
+    "in_window": {
+      "job_index": 18,
+      "open_fail_rate": 0.0,
+      "closed_fail_rate": 0.0
+    }
+  }
+}
