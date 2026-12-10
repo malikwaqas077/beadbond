@@ -1,5 +1,7 @@
 # BeadBond
 
+**Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net/beadbond/ · **Video walkthrough:** attached to the [v0.1.0 release](https://github.com/malikwaqas077/beadbond/releases/tag/v0.1.0)
+
 Synthetic process-control demo for large-format additive manufacturing. Built for the University of Exeter × Rapid Fusion KTP (vacancy 0899, jobs.ac.uk DTU695).
 
 This is not a Rapid Fusion print, not a real polymer, and not software that should drive a machine. The print log is generated from a pellet-extruder cell I invented. Bead size (target 12 mm) and the bonding window (142–188 °C) are choices I made so the problem is visible. They are not a material datasheet and not Rapid Fusion process settings.
